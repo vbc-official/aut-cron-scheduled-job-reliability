@@ -1,0 +1,17 @@
+{
+  "name": "aut-cron-scheduled-job-reliability",
+  "displayName": "Cron Job Locking, Dead-Man's Switch Alerts, and Overlap Prevention (Khóa tiến trình Cron Job, cảnh báo Dead-Man's Switch và chống chạy chồng lấn)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aut-cron-scheduled-job-reliability",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Cron Job Locking, Dead-Man's Switch Alerts, and Overlap Prevention | Khóa tiến trình Cron Job, cảnh báo Dead-Man's Switch và chống chạy chồng lấn - Gia cố Linux cron job và systemd",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply aut-cron-scheduled-job-reliability (Khóa tiến trình Cron Job, cảnh báo Dead-Man's Switch và chống chạy chồng lấn) to my current task",
+    "Validate inputs and checklist for aut-cron-scheduled-job-reliability"
+  ]
+}
